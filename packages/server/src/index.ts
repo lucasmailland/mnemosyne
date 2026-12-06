@@ -1412,6 +1412,12 @@ async function bootFromEnv(): Promise<void> {
     }
   }
 
+  // ---- Federation (optional peer dep) ----
+  // Before createApp: it mounts the federation routes only when deps.federation
+  // is set, so wiring it afterwards left the routes out while the log said
+  // federation.ready.
+  await wireFederation({ databaseUrl, deps });
+
   const app = createApp({ deps, version: VERSION });
 
   // §4 WebSocket subscriptions — mount /memory/ws and wire injectWebSocket.
@@ -1924,9 +1930,6 @@ async function bootFromEnv(): Promise<void> {
 
   // ---- Plugin loader (optional peer dep) ----
   const pluginLoader = await wirePlugins({ deps });
-
-  // ---- Federation (optional peer dep) ----
-  await wireFederation({ databaseUrl, deps });
 
   // ── §28 cron registry startup (Wave Y2) ──────────────────────────────────────
   let cronRegistry: { stop(): void } | undefined;
