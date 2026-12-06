@@ -1,7 +1,5 @@
 # @mnemo-ai/consolidation
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Background memory consolidation service — similarity-gates repeated facts and schedules sleep-cycle processing.
 >
 > **Depends on:** @mnemo-ai/types, @mnemo-ai/core

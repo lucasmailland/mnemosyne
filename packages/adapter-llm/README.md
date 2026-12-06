@@ -1,7 +1,5 @@
 # @mnemo-ai/adapter-llm
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Bridges the LLMAdapter port to concrete llm-providers. Handles per-task routing, budget guard, and provider fallback.
 >
 > **Depends on:** @mnemo-ai/types, @mnemo-ai/llm-providers

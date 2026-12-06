@@ -1,7 +1,5 @@
 # @mnemo-ai/adapter-redis
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Implements CacheAdapter port via Redis/ioredis. Used for hot-tier recall (last N turns) and session caching.
 >
 > **Depends on:** @mnemo-ai/types, ioredis

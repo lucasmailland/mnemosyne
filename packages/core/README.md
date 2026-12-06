@@ -1,7 +1,5 @@
 # @mnemo-ai/core
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Pure cognitive engine — no I/O, no infrastructure imports in src/v3/. All I/O via port interfaces injected through CoreContext.
 >
 > **Depends on:** @mnemo-ai/types only (in src/v3/). Legacy v2 code outside v3/ has documented drizzle debt.

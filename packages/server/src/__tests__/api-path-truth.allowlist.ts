@@ -64,13 +64,6 @@ export const ALLOWLIST: readonly Allowance[] = [
     reason: "Spanish sibling of API.md (docs-two-languages): the same 4 negation-context mentions.",
   },
   {
-    kind: "frozen",
-    path: "docs/architecture/API_PATHS.es.md",
-    expected: 50,
-    reason:
-      "Spanish sibling of API_PATHS.md (docs-two-languages): same count, same SUPERSEDED banner.",
-  },
-  {
     kind: "foreign",
     path: "scripts/collect-soc2-evidence.sh",
     pattern: /\$\{PROMETHEUS_URL\}\/api\/v1\/query/,

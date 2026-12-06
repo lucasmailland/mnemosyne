@@ -1,7 +1,5 @@
 # @mnemo-ai/llm-providers
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Pluggable LLM backends (OpenAI, Anthropic, local). Never imported by core — always injected via adapter-llm.
 >
 > **Depends on:** provider SDKs (openai, @anthropic-ai/sdk, etc.)

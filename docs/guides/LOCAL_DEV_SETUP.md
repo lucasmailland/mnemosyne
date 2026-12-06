@@ -1,7 +1,5 @@
 # Local Dev Setup (Postgres only, server process)
 
-**English** · [Español](LOCAL_DEV_SETUP.es.md)
-
 Use this guide when `pnpm docker:up` fails or you want a faster dev loop without
 building Docker images. You run Postgres + Redis in containers and the server as
 a local Node process.

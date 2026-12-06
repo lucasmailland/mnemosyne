@@ -1,7 +1,5 @@
 # Debugging RLS Isolation Issues
 
-**English** · [Español](DEBUG_RLS_ISOLATION.es.md)
-
 ## 1. How RLS Works in Mnemosyne
 
 Every workspace-scoped query goes through `withWorkspace()` in

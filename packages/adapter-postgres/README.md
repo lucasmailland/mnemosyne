@@ -1,7 +1,5 @@
 # @mnemo-ai/adapter-postgres
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Implements StorageAdapter port via DrizzleORM + Postgres. Also owns the v3 migration stream (migrations/baseline/).
 >
 > **Depends on:** @mnemo-ai/types, drizzle-orm, postgres

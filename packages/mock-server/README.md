@@ -1,7 +1,5 @@
 # @mnemo-ai/mock-server
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Deterministic offline mock of a subset of the Mnemosyne HTTP API. Runs in-memory with no DB or Redis required — designed for local dev and CI tests that need a real HTTP server without infrastructure.
 >
 > **Depends on:** hono

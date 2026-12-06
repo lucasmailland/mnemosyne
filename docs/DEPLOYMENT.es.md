@@ -140,4 +140,4 @@ El flujo heredado se vuelve a aplicar sin efecto (todas las migraciones ya está
 flujo v3 añade el esquema `mnemosyne`. **No se requiere ninguna migración de datos**: las
 tablas de tareas en segundo plano de v3 empiezan vacías. (Migrar los datos de _hechos_ heredados de v2 a las
 primitivas de v3 es un asunto aparte y opcional, que resuelve la CLI `mnemo-migrate` de `@mnemo-ai/cup`;
-consulta [`packages/cup/README.md`](../packages/cup/README.es.md).)
+consulta [`packages/cup/README.md`](../packages/cup/README.md).)

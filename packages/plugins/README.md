@@ -1,7 +1,5 @@
 # @mnemo-ai/plugins
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Full plugin hook surface (§21) — lifecycle, write-path, read-path, async event hooks, sync polling, verification. 10 built-in plugins. Timeout auto-disable (MNEMO_010).
 >
 > **Depends on:** (no Mnemosyne monorepo deps — standalone)
