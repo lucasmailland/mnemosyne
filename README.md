@@ -31,7 +31,7 @@ Mnemosyne stores typed memories with their source, their confidence and the peri
 
 **It fits** if your agents serve several users or customers, if you need to audit what an agent knew at a given moment, or if you want the memory on your own infrastructure. **It is more than you need** for a single-user notebook that only wants similarity search: plain pgvector will do.
 
-> **Alpha.** The main paths work and are tested against real Postgres, and the API can still change within 3.x. [`docs/STATUS.md`](./docs/STATUS.md) lists what is stable, beta and planned. Self-hosted only: there is no hosted service.
+> **Alpha.** The main paths work and are tested against real Postgres, and the API can still change before 1.0. [`docs/STATUS.md`](./docs/STATUS.md) lists what is stable, beta and planned. Self-hosted only: there is no hosted service.
 
 ## Quickstart
 

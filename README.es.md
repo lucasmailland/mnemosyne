@@ -31,7 +31,7 @@ Mnemosyne guarda memorias con tipo, con su origen, su confianza y el período en
 
 **Te sirve** si tus agentes atienden a varios usuarios o clientes, si necesitas auditar qué sabía un agente en un momento dado o si quieres la memoria en tu propia infraestructura. **Es más de lo que necesitas** para un cuaderno de un solo usuario que solo busca por similitud: con pgvector alcanza.
 
-> **Alfa.** Los caminos principales funcionan y están probados contra Postgres real, y la API todavía puede cambiar dentro de la serie 3.x. [`docs/STATUS.md`](./docs/STATUS.md) lista qué es estable, beta o planificado. Solo autoalojado: no hay un servicio en la nube.
+> **Alfa.** Los caminos principales funcionan y están probados contra Postgres real, y la API todavía puede cambiar antes de la 1.0. [`docs/STATUS.md`](./docs/STATUS.md) lista qué es estable, beta o planificado. Solo autoalojado: no hay un servicio en la nube.
 
 ## Inicio rápido
 

@@ -1,6 +1,6 @@
 # Roadmap
 
-Mnemosyne is in alpha, on the `3.6.x` line. What exists today is in
+Mnemosyne is in alpha, on the `0.1.x` line. What exists today is in
 [`docs/STATUS.md`](./docs/STATUS.md) and the README; this file only lists what is still ahead.
 
 ## Where it stands (2026-11-19)
