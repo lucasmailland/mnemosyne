@@ -60,7 +60,7 @@
     "@mnemo-ai/adapter-postgres": "workspace:*",
     "@types/node": "^26.6.5",
     "@vitest/coverage-v8": "^5.1.1",
-    "postgres": "^3.4.9",
+    "postgres": "^4.2.0",
     "testcontainers": "^12.2.1",
     "tsup": "^9.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
