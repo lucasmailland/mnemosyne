@@ -1003,7 +1003,7 @@ Vincularse a uno mismo (tu propio `userId`) siempre está permitido. Vincular a 
   "db": "ok",
   "embedder": "ok",
   "queue": "ok",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "recallLatencyP50Ms": 42
 }
 ```

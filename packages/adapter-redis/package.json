@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/adapter-redis",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Redis/Valkey cache adapter for Mnemosyne — implements CacheAdapter port.",
   "license": "Apache-2.0",

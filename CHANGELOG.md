@@ -10,6 +10,8 @@ changes what users see adds a line under **Unreleased**; see [CONTRIBUTING.md](C
 
 ## [Unreleased]
 
+## [0.1.1] — 2026-12-07
+
 ### Fixed
 
 - Federation routes mount at boot again. The server wired federation after building its router,
@@ -71,5 +73,6 @@ and its history is not part of this repository.
 See [`docs/STATUS.md`](docs/STATUS.md): pinning does not raise a fact in recall, default recall
 searches seven of the ten kinds, and the Python and Go SDKs are not on PyPI or tagged yet.
 
-[Unreleased]: https://github.com/lucasmailland/mnemosyne/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/lucasmailland/mnemosyne/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/lucasmailland/mnemosyne/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/lucasmailland/mnemosyne/releases/tag/v0.1.0

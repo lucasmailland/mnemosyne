@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/harness",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Dependency-light local transcript harness for Mnemosyne hosts.",
   "license": "Apache-2.0",

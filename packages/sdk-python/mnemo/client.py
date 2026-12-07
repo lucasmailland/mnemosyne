@@ -30,7 +30,7 @@ import httpx
 from .types import MnemosyneAPIError, MnemosyneNetworkError, MnemosyneResponseError, MnemosyneTimeoutError
 
 _DEFAULT_TIMEOUT = 30.0
-_SDK_USER_AGENT = "mnemosyne-sdk-python/0.1.0"
+_SDK_USER_AGENT = "mnemosyne-sdk-python/0.1.1"
 
 
 def _build_headers(api_key: str, extra: Optional[Dict[str, str]] = None) -> Dict[str, str]:

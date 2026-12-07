@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/federation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Ed25519-signed peer-to-peer sync for Mnemosyne — tombstone protocol, resurrection guard, conflict resolution.",
   "license": "Apache-2.0",

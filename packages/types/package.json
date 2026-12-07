@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/types",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared domain types and port interfaces for Mnemosyne, cognitive memory for AI agents.",
   "license": "Apache-2.0",
   "author": "Lucas Mailland",

@@ -8,7 +8,7 @@
 >
 > **Expone:** `mnemo.Client`, `mnemo.NewClient`, `mnemo.NewIdempotencyKey`, `mnemo.WithIdempotencyKey`, tipo de error `mnemo.APIError`
 >
-> **Estado:** ALPHA — versión 0.1.0
+> **Estado:** ALPHA — versión 0.1.1
 >
 > **Ver también:** [CLAUDE.md](../../CLAUDE.md) · [docs/INDEX.md](../../docs/INDEX.md) · [packages/client-ts/README.md](../client-ts/README.es.md)
 

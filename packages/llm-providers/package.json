@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/llm-providers",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Pluggable LLM adapters for Mnemosyne — OpenAI, Anthropic, Google, Cohere, Mistral, Voyage, AWS Bedrock, Ollama. Bring-your-own-model embeddings and judgments.",
   "license": "Apache-2.0",

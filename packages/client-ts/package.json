@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/client-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Typed TypeScript client for the Mnemosyne HTTP API. No runtime dependencies; Node 20+, Bun, Deno, Workers and browsers.",
   "keywords": [
     "mnemosyne",

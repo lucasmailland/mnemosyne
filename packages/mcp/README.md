@@ -1003,7 +1003,7 @@ Self-link (your own `userId`) is always allowed. Linking a _different_ user — 
   "db": "ok",
   "embedder": "ok",
   "queue": "ok",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "recallLatencyP50Ms": 42
 }
 ```

@@ -7,9 +7,13 @@
         "0.1.0": {
           "installPath": "packages/plugin",
           "pluginFile": ".claude-plugin/plugin.json"
+        },
+        "0.1.1": {
+          "installPath": "packages/plugin",
+          "pluginFile": ".claude-plugin/plugin.json"
         }
       },
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     }
   }
 }

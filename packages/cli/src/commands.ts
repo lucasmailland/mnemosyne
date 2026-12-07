@@ -105,7 +105,7 @@ export function createClient(url: string, apiKey: string): MnemosyneClient {
   return new MnemosyneClient({
     url,
     apiKey,
-    userAgent: "mnemo-cli/0.1.0",
+    userAgent: "mnemo-cli/0.1.1",
     locale: getLocale(),
     ...(globalWorkspaceId ? { workspaceId: globalWorkspaceId } : {}),
   });

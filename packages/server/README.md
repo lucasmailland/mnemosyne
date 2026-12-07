@@ -113,7 +113,7 @@ import { createApp } from "@mnemo-ai/server";
 
 const app = createApp({
   deps: { core, apiKeys, llm, embedModel: "text-embedding-3-small" },
-  version: "0.1.0",
+  version: "0.1.1",
 });
 
 export default app; // works with serve, Vercel, Cloudflare Workers (Node compat), etc.
@@ -128,10 +128,10 @@ export default app; // works with serve, Vercel, Cloudflare Workers (Node compat
 ## Docker
 
 ```bash
-docker build -f docker/Dockerfile.server -t mnemosyne-server:0.1.0 .
+docker build -f docker/Dockerfile.server -t mnemosyne-server:0.1.1 .
 docker run --rm -p 3939:3939 \
   -e MNEMO_DATABASE_URL=postgres://... \
-  mnemosyne-server:0.1.0
+  mnemosyne-server:0.1.1
 ```
 
 Non-root user, multi-stage build, `HEALTHCHECK` against `/healthz`. For a full

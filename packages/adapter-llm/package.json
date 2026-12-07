@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/adapter-llm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "LLM adapter for Mnemosyne — thin wrapper around @mnemo-ai/llm-providers implementing LLMAdapter port.",
   "license": "Apache-2.0",

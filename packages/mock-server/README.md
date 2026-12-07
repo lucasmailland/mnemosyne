@@ -6,7 +6,7 @@
 >
 > **Exposes:** `createMockApp` (ESM export) · `mnemo-mock` (CLI binary)
 >
-> **Status:** ALPHA — version 0.1.0
+> **Status:** ALPHA — version 0.1.1
 >
 > **See also:** [CLAUDE.md](../../CLAUDE.md) · [docs/INDEX.md](../../docs/INDEX.md) · [packages/client-ts/README.md](../client-ts/README.md)
 

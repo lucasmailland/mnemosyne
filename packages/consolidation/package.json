@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/consolidation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Sleep-cycle consolidation worker for Mnemosyne — promotes episodic memories to semantic long-term storage.",
   "license": "Apache-2.0",

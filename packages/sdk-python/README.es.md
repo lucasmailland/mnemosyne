@@ -8,7 +8,7 @@
 >
 > **Expone:** `MnemosyneClient`, `AsyncMnemosyneClient`, clases de error
 >
-> **Estado:** ALPHA — versión 0.1.0
+> **Estado:** ALPHA — versión 0.1.1
 >
 > **Ver también:** [CLAUDE.md](../../CLAUDE.md) · [docs/INDEX.md](../../docs/INDEX.md) · [packages/client-ts/README.md](../client-ts/README.es.md)
 

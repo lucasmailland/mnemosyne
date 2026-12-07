@@ -42,7 +42,7 @@ import (
 
 const (
 	defaultTimeout    = 30 * time.Second
-	sdkVersion        = "0.1.0"
+	sdkVersion        = "0.1.1"
 	sdkUserAgent      = "mnemosyne-sdk-go/" + sdkVersion
 	defaultMaxRetries = 3
 )

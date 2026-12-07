@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/adapter-postgres",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "PostgreSQL + Drizzle ORM storage adapter for Mnemosyne — implements StorageAdapter port.",
   "license": "Apache-2.0",

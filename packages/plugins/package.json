@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/plugins",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Plugin runtime for Mnemosyne — in-process fault isolation, PluginContext API, plugin registry.",
   "license": "Apache-2.0",

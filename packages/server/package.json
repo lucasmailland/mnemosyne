@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/server",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Hono-based HTTP API server for Mnemosyne — wraps @mnemo-ai/core with bearer-auth, OpenAPI docs, and structured logging. Stateless and horizontally scalable.",
   "license": "Apache-2.0",

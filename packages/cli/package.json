@@ -1,6 +1,6 @@
 {
   "name": "@mnemo-ai/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The mnemo command for Mnemosyne agent memory: recall, remember, sessions and keys, plus mnemo install for Claude Code, Cursor, Codex, Gemini CLI and OpenCode.",
   "license": "Apache-2.0",
   "author": "Lucas Mailland",

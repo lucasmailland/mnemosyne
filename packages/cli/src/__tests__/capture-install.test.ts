@@ -511,15 +511,15 @@ describe("distribution manifest and protocol copy alignment", () => {
     expect(existsSync(join(bundledPluginDir, ".claude-plugin", "plugin.json"))).toBe(true);
   });
 
-  it("canonical and bundled version equal 0.1.0", () => {
+  it("canonical and bundled version equal 0.1.1", () => {
     const canonicalManifest = JSON.parse(
       readFileSync(join(canonicalPluginDir, ".claude-plugin", "plugin.json"), "utf8")
     );
     const bundledManifest = JSON.parse(
       readFileSync(join(bundledPluginDir, ".claude-plugin", "plugin.json"), "utf8")
     );
-    expect(canonicalManifest.version).toBe("0.1.0");
-    expect(bundledManifest.version).toBe("0.1.0");
+    expect(canonicalManifest.version).toBe("0.1.1");
+    expect(bundledManifest.version).toBe("0.1.1");
   });
 
   it("bundled skill contains subtype guidance and the plugin session marker", () => {
