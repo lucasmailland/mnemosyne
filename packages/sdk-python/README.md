@@ -12,7 +12,7 @@
 >
 > **See also:** [CLAUDE.md](../../CLAUDE.md) · [docs/INDEX.md](../../docs/INDEX.md) · [packages/client-ts/README.md](../client-ts/README.md)
 
-Python SDK for the Mnemosyne v3 cognitive memory server. Two clients share the same method surface: `MnemosyneClient` (synchronous, backed by `httpx.Client`) and `AsyncMnemosyneClient` (async, backed by `httpx.AsyncClient`). Requires Python ≥ 3.9.
+Python SDK for the Mnemosyne v3 cognitive memory server. Two clients share the same method surface: `MnemosyneClient` (synchronous, backed by `httpx.Client`) and `AsyncMnemosyneClient` (async, backed by `httpx.AsyncClient`). Requires Python ≥ 3.10.
 
 ## Install
 

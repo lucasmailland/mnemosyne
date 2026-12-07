@@ -10,6 +10,17 @@ changes what users see adds a line under **Unreleased**; see [CONTRIBUTING.md](C
 
 ## [Unreleased]
 
+### Changed
+
+- The Python SDK (`mnemo-ai-sdk`) requires Python 3.10 or later. Python 3.9 reached end of life in
+  October 2025, and the fixed releases of its dependencies (`anyio`, `pytest`) no longer support it.
+
+### Security
+
+- Dependencies moved past published advisories: `ws` 8.23.1 (the server's WebSocket),
+  `cross-spawn` 7.1.2, `minimatch` 11.0.11, and in the Python SDK's lockfile `anyio` 4.16.0
+  and `certifi` 2026.11.20.
+
 ## [0.1.1] — 2026-12-07
 
 ### Fixed
