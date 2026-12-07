@@ -3,6 +3,12 @@
 All notable changes are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] — 2026-12-07
+
+### Changed
+
+- No changes of its own: the version moves with the rest of the packages.
+
 ## [0.1.0] — 2026-11-22
 
 First public release of `@mnemo-ai/llm-providers`. Versioning starts here: the earlier internal
