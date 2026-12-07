@@ -173,7 +173,7 @@ El dashboard muestra qué se escribió y qué se recordó, las memorias en sí, 
 
 ## Qué obtienes
 
-202 rutas REST con OpenAPI, 37 herramientas MCP, 49 comandos de CLI y un dashboard, sobre un solo Postgres.
+202 operaciones REST (149 rutas) con OpenAPI, 37 herramientas MCP, 49 comandos de CLI y un dashboard, sobre un solo Postgres.
 
 **Memoria**
 

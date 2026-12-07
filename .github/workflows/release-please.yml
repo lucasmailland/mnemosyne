@@ -1,7 +1,7 @@
 # release-please — automates SemVer + CHANGELOG.md from Conventional Commits.
 #
 # How it works:
-#   1. On every push to main, the action scans commit messages since the last
+#   1. When started by hand (it no longer runs on push), the action scans commit messages since the last
 #      release tag and computes the next version (feat → minor, fix → patch,
 #      BREAKING CHANGE → major; pre-1.0 keeps minor for breaking changes).
 #   2. It opens a "Release PR" with the proposed version bump, an updated
@@ -20,9 +20,10 @@
 # Config: .github/release-please-config.json + .github/.release-please-manifest.json
 name: release-please
 
+# Manual only: releases are cut by hand (docs/RELEASING.md). A push to main must never
+# open a release PR or publish anything if GitHub Actions is turned back on.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: write

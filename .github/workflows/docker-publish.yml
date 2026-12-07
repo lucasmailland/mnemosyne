@@ -1,6 +1,7 @@
 # Publish multi-arch Docker images for the Mnemosyne server + migrate
-# containers to GitHub Container Registry (GHCR) on every release tag
-# (`v*`) cut by release-please, and on every push to `main` (as `:edge`).
+# containers to GitHub Container Registry (GHCR). It runs only when started
+# by hand (workflow_dispatch); it used to run on every release tag and on
+# every push to `main` (as `:edge`).
 #
 # Consumers can pull:
 #
@@ -26,10 +27,9 @@
 #     actor, and the auto-issued `GITHUB_TOKEN`).
 name: docker-publish
 
+# Manual only: images are built by hand from the release commit (docs/RELEASING.md). A push
+# or a tag must never publish an image if GitHub Actions is turned back on.
 on:
-  push:
-    branches: [main]
-    tags: ["v*"]
   workflow_dispatch:
 
 env:

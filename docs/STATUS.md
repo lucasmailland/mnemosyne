@@ -4,7 +4,7 @@ What works today, what is partial and what is not there. Mnemosyne is **alpha**,
 line. Statuses come from reading the code and its tests, not from the spec; update a row only when
 a code change confirms it.
 
-**As of:** 2026-11-18. Counts below were measured on that date.
+**As of:** 2026-12-07. Counts below were re-checked against the code on that date.
 
 ## Legend
 
@@ -21,7 +21,7 @@ a code change confirms it.
 | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Packages     | 18 under `packages/` plus the `packages/plugin` host plugin, a Python SDK and a Go SDK                                                                          |
 | On npm       | `@mnemo-ai/cli`, `@mnemo-ai/mcp`, `@mnemo-ai/client-ts`, `@mnemo-ai/types`; everything else is internal (server and migrate images, or bundled in the CLI)      |
-| HTTP API     | 202 OpenAPI routes (`createRoute`) on Hono, plus gRPC/ConnectRPC and WebSocket subscriptions                                                                    |
+| HTTP API     | 202 OpenAPI operations (`createRoute`) over 149 paths on Hono, plus gRPC/ConnectRPC and WebSocket subscriptions                                                 |
 | MCP          | 37 tools, none a stub, all served by default; `MNEMO_MCP_TOOLS=core` trims to 9                                                                                 |
 | CLI          | 49 commands (`packages/cli/src/__tests__/command-routes.snapshot.json`)                                                                                         |
 | Database     | Postgres with pgvector; 79 v3 migrations (`packages/adapter-postgres/migrations/baseline/`) and the 40-file v2 stream (`packages/core/migrations/`); RLS forced |
@@ -103,8 +103,9 @@ a code change confirms it.
 
 ## Not there yet
 
-- **Releases from git.** Versioning restarted at `0.1.0`; nothing at `0.1.0` is on npm yet. Publish
-  `types`, `client-ts`, `mcp` and `cli` in that order; see [`RELEASING.md`](RELEASING.md).
+- **Automated releases.** Versioning restarted at `0.1.0`, which is on npm since 2026-11-24.
+  Releases are still cut by hand from a git commit: publish `types`, `client-ts`, `mcp` and `cli`
+  in that order and build the Docker images yourself; see [`RELEASING.md`](RELEASING.md).
 - **CI.** The workflows exist in `.github/workflows/` but GitHub Actions is off.
 - **SDK distribution.** No PyPI package, no Go module tag.
 - **`full` host capture.** No host build has transcript and deletion proofs.

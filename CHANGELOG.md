@@ -10,6 +10,27 @@ changes what users see adds a line under **Unreleased**; see [CONTRIBUTING.md](C
 
 ## [Unreleased]
 
+### Fixed
+
+- Federation routes mount at boot again. The server wired federation after building its router,
+  so the nine federation paths were missing from the router and from `/openapi.json` even though
+  the log said `federation.ready`.
+- Scoped API keys (`MNEMO_SCOPED_AUTH=1`) verify the secret before anything else, so a wrong
+  secret can no longer tell a revoked, expired or unknown key apart: every failure answers
+  `Invalid API key`.
+- Managed session collapse keeps distinct facts that share a `topicKey` instead of letting one
+  replace the other, and an exact repetition keeps the supporting messages of every copy.
+- Recall's worth gate reads the raw success and failure evidence, not the decayed prior, so a
+  memory judged useful long ago no longer becomes unservable as it decays.
+- The dashboard runs `react-dom` at the same version as `react` (19.3.1).
+
+### Changed
+
+- Dependencies: `@opentelemetry/api` 1.10.0, `@opentelemetry/exporter-trace-otlp-http` 0.301.2,
+  `@vitest/coverage-v8` 5.1.1 and `tinybench` 6.2.4.
+- `release-please.yml` and `docker-publish.yml` run only when started by hand, so turning GitHub
+  Actions back on can no longer publish a release or an image from a push.
+
 ## [0.1.0] — 2026-11-22
 
 First public release. Versioning starts here: the earlier internal `3.x` line is not continued,

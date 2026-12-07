@@ -173,7 +173,7 @@ The dashboard shows what was written and recalled, the memories themselves, the 
 
 ## What you get
 
-202 REST routes with OpenAPI, 37 MCP tools, 49 CLI commands and a dashboard, over one Postgres.
+202 REST operations (149 paths) with OpenAPI, 37 MCP tools, 49 CLI commands and a dashboard, over one Postgres.
 
 **Memory**
 

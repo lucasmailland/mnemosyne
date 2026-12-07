@@ -2,7 +2,7 @@
   "name": "@mnemo-ai/dashboard",
   "version": "0.1.0",
   "private": true,
-  "description": "Mnemosyne web dashboard — observability, configuration, and interactive recall (Next.js 15)",
+  "description": "Mnemosyne web dashboard — observability, configuration, and interactive recall (Next.js 16)",
   "scripts": {
     "dev": "pnpm --filter \"@mnemo-ai/dashboard^...\" build && next dev",
     "build": "next build",
