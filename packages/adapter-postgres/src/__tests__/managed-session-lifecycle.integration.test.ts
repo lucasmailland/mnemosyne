@@ -1,7 +1,12 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { GenericContainer, type StartedTestContainer, Wait } from "testcontainers";
 import postgres from "postgres";
-import { canonicalJson, sha256Hex, type HarnessEvent } from "../../../types/src/index.js";
+import {
+  canonicalJson,
+  sha256Hex,
+  type HarnessEvent,
+  type HarnessEventAck,
+} from "../../../types/src/index.js";
 import { createDrizzleClient, DrizzleStorageAdapter } from "../DrizzleStorageAdapter.js";
 import { migrate } from "../migrate.js";
 
@@ -121,6 +126,15 @@ async function sessionRow(id: string) {
 
 function hashEvent<T extends Omit<HarnessEvent, "payloadHash">>(event: T): HarnessEvent {
   return { ...event, payloadHash: sha256Hex(canonicalJson(event)) } as HarnessEvent;
+}
+
+async function untilSettled(send: () => Promise<HarnessEventAck>): Promise<HarnessEventAck> {
+  let ack = await send();
+  for (let attempt = 0; ack.retryable && attempt < 20; attempt++) {
+    await new Promise((resolve) => setTimeout(resolve, 25));
+    ack = await send();
+  }
+  return ack;
 }
 
 async function ingest(event: HarnessEvent) {
@@ -701,43 +715,50 @@ describe("managed session lifecycle", () => {
           collapse_lease_owner = 'worker', collapse_lease_expires_at = NOW() + interval '1 minute'
       WHERE id = ${leased}
     `;
+    // The two appends race for the source lock. If sequence 3 wins, the server answers
+    // `source_sequence_gap` (retryable) because sequence 2 is not in yet; a client resends
+    // retryable events, so the test does too instead of assuming an order.
     await Promise.all([
-      ingest(
-        hashEvent({
-          ...common,
-          eventId: `${leasedSource}-append-1`,
-          hostSessionId: leasedSource,
-          enqueueSequence: 2,
-          type: "turn.append",
-          sourceGeneration: 0,
-          hostMessageId: "after-lease-1",
-          role: "user",
-          content: "continued once",
-          contentHash: sha256Hex("continued once"),
+      untilSettled(() =>
+        ingest(
+          hashEvent({
+            ...common,
+            eventId: `${leasedSource}-append-1`,
+            hostSessionId: leasedSource,
+            enqueueSequence: 2,
+            type: "turn.append",
+            sourceGeneration: 0,
+            hostMessageId: "after-lease-1",
+            role: "user",
+            content: "continued once",
+            contentHash: sha256Hex("continued once"),
+          })
+        )
+      ),
+      untilSettled(() =>
+        secondAdapter.ingestHarnessEvent({
+          workspaceId: WS_A,
+          provenance: {
+            actorId: "key:test",
+            actorType: "api_key",
+            userId: null,
+            sensitivityCeiling: "internal",
+          },
+          event: hashEvent({
+            ...common,
+            eventId: `${leasedSource}-append-2`,
+            hostSessionId: leasedSource,
+            enqueueSequence: 3,
+            type: "turn.append",
+            sourceGeneration: 0,
+            hostMessageId: "after-lease-2",
+            role: "assistant",
+            content: "continued twice",
+            contentHash: sha256Hex("continued twice"),
+          }),
+          receivedAt: new Date(), // determinism-ok: ingestion timestamp is the caller's wall clock; the assertion never depends on its value
         })
       ),
-      secondAdapter.ingestHarnessEvent({
-        workspaceId: WS_A,
-        provenance: {
-          actorId: "key:test",
-          actorType: "api_key",
-          userId: null,
-          sensitivityCeiling: "internal",
-        },
-        event: hashEvent({
-          ...common,
-          eventId: `${leasedSource}-append-2`,
-          hostSessionId: leasedSource,
-          enqueueSequence: 3,
-          type: "turn.append",
-          sourceGeneration: 0,
-          hostMessageId: "after-lease-2",
-          role: "assistant",
-          content: "continued twice",
-          contentHash: sha256Hex("continued twice"),
-        }),
-        receivedAt: new Date(), // determinism-ok: ingestion timestamp is the caller's wall clock; the assertion never depends on its value
-      }),
     ]);
     const successors = await raw<Array<{ id: string; predecessor_session_id: string }>>`
       SELECT id, predecessor_session_id FROM mnemosyne.mnemo_session
