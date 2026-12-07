@@ -1,7 +1,5 @@
 # How to Add a New LLM Provider
 
-**English** · [Español](ADD_AN_LLM_PROVIDER.es.md)
-
 > **Status: Implemented guide — verified 2026-06-13**
 > Verified against: `packages/types/src/ports.ts`, `packages/llm-providers/src/`, `packages/adapter-llm/src/index.ts`, `packages/server/src/index.ts`, `packages/server/src/deps.ts`
 

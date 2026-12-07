@@ -1,7 +1,5 @@
 # ADR — API Path Scheme (§4 reconciliation)
 
-**English** · [Español](API_PATHS.es.md)
-
 **Date:** 2026-06-18 · **Status:** SUPERSEDED (see notice below) · **Supersedes:** the aspirational
 `Base: /v1/memory` path list in `MEMORY_IMPROVEMENT.md` §4 (pre-implementation).
 

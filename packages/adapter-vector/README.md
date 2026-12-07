@@ -1,7 +1,5 @@
 # @mnemo-ai/adapter-vector
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Implements VectorAdapter port via pgvector HNSW index. Handles embedding storage and similarity search.
 >
 > **Depends on:** @mnemo-ai/types, postgres

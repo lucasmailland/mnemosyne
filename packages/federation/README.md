@@ -1,7 +1,5 @@
 # @mnemo-ai/federation
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Cross-instance memory federation — peer discovery, federated recall voting, trust-weighted aggregation.
 >
 > **Depends on:** @mnemo-ai/types, @mnemo-ai/core

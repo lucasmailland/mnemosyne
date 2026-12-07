@@ -1,7 +1,5 @@
 # @mnemo-ai/cup
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Cognitive Upgrade Protocol — deterministic v2→v3 data migration. Run once during system upgrades.
 >
 > **Depends on:** @mnemo-ai/types (`@mnemo-ai/core` is a peer, not a hard dep)

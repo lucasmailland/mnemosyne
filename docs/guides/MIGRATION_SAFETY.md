@@ -1,7 +1,5 @@
 # Migration Safety Guide
 
-**English** · [Español](MIGRATION_SAFETY.es.md)
-
 This guide explains how to write safe database migrations for Mnemosyne and how to use the migration safety linter.
 
 ## Overview

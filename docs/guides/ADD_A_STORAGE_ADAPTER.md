@@ -1,7 +1,5 @@
 # How to Add a New StorageAdapter
 
-**English** · [Español](ADD_A_STORAGE_ADAPTER.es.md)
-
 ## 1. When to Write a New Adapter
 
 Write a new adapter when you need a **fundamentally different storage backend** — for example:

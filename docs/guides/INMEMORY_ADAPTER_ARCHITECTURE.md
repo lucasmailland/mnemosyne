@@ -1,7 +1,5 @@
 # InMemoryStorageAdapter Architecture
 
-**English** · [Español](INMEMORY_ADAPTER_ARCHITECTURE.es.md)
-
 ## Overview
 
 `InMemoryStorageAdapter` in `packages/types/src/testing/` is the primary test double for the `StorageAdapter` interface across the monorepo. It implements the complete `StorageAdapter` contract in-memory, allowing unit tests to avoid database dependencies.

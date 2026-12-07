@@ -73,7 +73,7 @@ arma el motor con puertos inyectados: `storage`, `vector`, `embed`, `outbox`, `l
 `telemetry` son obligatorios; `cache`, `llm`, `queue` y `auth`, opcionales. No recibe una
 URL de base de datos, no abre conexiones y no corre migraciones. El servidor hace este
 cableado en `packages/server/src/index.ts`; los detalles están en
-[packages/core/README.es.md](../../packages/core/README.es.md).
+[packages/core/README.md](../../packages/core/README.md).
 
 ---
 

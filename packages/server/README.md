@@ -1,7 +1,5 @@
 # @mnemo-ai/server
 
-**English** · [Español](README.es.md)
-
 > **AI pointer:** Hono HTTP server exposing the Mnemosyne API on port 3939. Stateless and horizontally scalable.
 >
 > **Depends on:** @mnemo-ai/core, @mnemo-ai/types, all adapters (injected), hono

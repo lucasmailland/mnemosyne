@@ -1,7 +1,5 @@
 # How to Add a New Cognitive Primitive
 
-**English** · [Español](ADD_A_PRIMITIVE.es.md)
-
 > **Status: Implemented guide — verified 2026-06-13**
 
 ---

@@ -348,7 +348,7 @@ Alfa. [`docs/STATUS.md`](./docs/STATUS.md) dice, función por función, qué and
 
 - `pnpm test` corre las suites unitarias y de contrato, sin necesidad de Docker. El repositorio tiene más de 1.000 archivos de pruebas.
 - `pnpm test:integration` corre contra Postgres y pgvector reales en contenedores, partiendo de una base vacía y sus 79 migraciones.
-- El aislamiento entre espacios de trabajo tiene sus propias pruebas con un rol de base restringido, como [`collapse-rls-nonsuperuser`](./packages/server/src/__tests__/integration/collapse-rls-nonsuperuser.integration.test.ts); [`DEBUG_RLS_ISOLATION.es.md`](./docs/guides/DEBUG_RLS_ISOLATION.es.md) explica cómo comprobarlo a mano.
+- El aislamiento entre espacios de trabajo tiene sus propias pruebas con un rol de base restringido, como [`collapse-rls-nonsuperuser`](./packages/server/src/__tests__/integration/collapse-rls-nonsuperuser.integration.test.ts); [`DEBUG_RLS_ISOLATION.es.md`](./docs/guides/DEBUG_RLS_ISOLATION.md) explica cómo comprobarlo a mano.
 
 Límites conocidos hoy:
 
