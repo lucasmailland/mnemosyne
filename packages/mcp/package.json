@@ -80,7 +80,7 @@
     "@types/bcrypt": "^6.0.0",
     "@types/node": "^26.6.5",
     "bcrypt": "^6.0.0",
-    "postgres": "^3.4.9",
+    "postgres": "^4.2.0",
     "prettier": "^3.9.6",
     "testcontainers": "^12.2.1",
     "tsup": "^9.0.0",
