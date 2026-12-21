@@ -128,7 +128,7 @@
     "@types/opossum": "^8.1.9",
     "@types/ws": "^8.18.2",
     "@vitest/coverage-v8": "^5.1.1",
-    "autocannon": "^8.0.0",
+    "autocannon": "^9.0.0",
     "js-yaml": "^5.5.0",
     "testcontainers": "^12.2.1",
     "tsup": "^9.0.0",
