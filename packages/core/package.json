@@ -101,7 +101,7 @@
     "lru-cache": "^11.5.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.1",
     "drizzle-orm": "^0.45.2",
     "postgres": "^3.4.9",

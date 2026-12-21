@@ -78,7 +78,7 @@
     "@mnemo-ai/server": "workspace:*",
     "@mnemo-ai/types": "workspace:*",
     "@types/bcrypt": "^6.0.0",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "bcrypt": "^6.0.0",
     "postgres": "^3.4.9",
     "prettier": "^3.9.6",
