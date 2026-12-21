@@ -91,7 +91,7 @@
     "bcrypt": "^6.0.0",
     "drizzle-orm": "^0.45.2",
     "hono": "^4.13.19",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.2.0",
     "lru-cache": "^11.5.2",
     "opossum": "^9.0.0",
     "pino": "^10.3.1",
