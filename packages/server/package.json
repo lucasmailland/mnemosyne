@@ -124,7 +124,7 @@
     "@types/autocannon": "^7.12.7",
     "@types/bcrypt": "^6.0.0",
     "@types/js-yaml": "^4.0.9",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@types/opossum": "^8.1.9",
     "@types/ws": "^8.18.2",
     "@vitest/coverage-v8": "^5.1.1",

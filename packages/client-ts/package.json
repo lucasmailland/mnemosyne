@@ -63,7 +63,7 @@
   },
   "devDependencies": {
     "@mnemo-ai/core": "workspace:*",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "msw": "^2.15.0",
     "tsup": "^9.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
